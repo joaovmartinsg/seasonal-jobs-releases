@@ -1,8 +1,8 @@
 # SeasonalJobs Automator
 
 <p align="center">
-  <a href="https://github.com/joaovmartinsg/seasonal-jobs-releases/releases/tag/v1.6.1">
-    <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.6.1-2563EB?style=for-the-badge" alt="Versão v1.6.1">
+  <a href="https://github.com/joaovmartinsg/seasonal-jobs-releases/releases/tag/v1.7.0">
+    <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.7.0-2563EB?style=for-the-badge" alt="Versão v1.7.0">
   </a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%20(64--bit)-0F172A?style=for-the-badge" alt="Windows 10/11 64-bit">
   <a href="https://github.com/joaovmartinsg/seasonal-jobs-releases/releases/latest/download/SeasonalJobs_Setup.exe">
@@ -16,22 +16,23 @@ O **SeasonalJobs Automator** é um aplicativo desktop para **Windows 10 e Window
 
 ## Download (Versão Atual)
 
-[**Baixar SeasonalJobs_Setup.exe (v1.6.1)**](https://github.com/joaovmartinsg/seasonal-jobs-releases/releases/latest/download/SeasonalJobs_Setup.exe)
+[**Baixar SeasonalJobs_Setup.exe (v1.7.0)**](https://github.com/joaovmartinsg/seasonal-jobs-releases/releases/latest/download/SeasonalJobs_Setup.exe)
 
 | Informação | Detalhes |
 | --- | --- |
-| **Versão atual** | `v1.6.1` |
-| **Data de lançamento** | 04/12/2026 |
-| **Tamanho do instalador (`SeasonalJobs_Setup.exe`)** | 44.24 MB |
-| **Hash SHA-256** | `dff2bd0dc68b584d6d89fa70cc8036ac46bf58e6f9f7ee5da24b3ab3e022b8dd` |
+| **Versão atual** | `v1.7.0` |
+| **Data de lançamento** | 05/12/2026 |
+| **Tamanho do instalador (`SeasonalJobs_Setup.exe`)** | 44.30 MB |
+| **Hash SHA-256** | `bd4fac886f9c05cbf7cf58d6ff652b80c23064f8c2cf6cea2fe7a0f65aa477f1` |
 
 - [Ver todas as versões lançadas e arquivos de verificação](https://github.com/joaovmartinsg/seasonal-jobs-releases/releases)
 
 ---
 
-## Novidades da versão v1.6.1
+## Novidades da versão v1.7.0
 
-- Correção na resiliência SMTP com rastreamento de etapa, `local_hostname` ASCII-safe, contexto SSL explícito e fallback automático entre `SSL:465` e `STARTTLS:587` - Correção de falso `Pausar revisão` quando a desconexão ocorre antes do envio real (`DATA`) - Backup diário otimizado com compressão `ZIP_DEFLATED` em segundo plano, eliminando lentidão na inicialização e excesso de uso de disco - Compactação do snapshot salvo no histórico para reduzir o crescimento do banco de dados
+- Melhorias gerais de estabilidade, desempenho e compatibilidade na versão `v1.7.0`.
+- Consulte a página de releases para acompanhar os detalhes completos desta atualização.
 
 ---
 
@@ -73,5 +74,5 @@ Get-FileHash .\SeasonalJobs_Setup.exe -Algorithm SHA256
 Compare o resultado exibido no PowerShell com o hash desta versão:
 
 ```text
-dff2bd0dc68b584d6d89fa70cc8036ac46bf58e6f9f7ee5da24b3ab3e022b8dd
+bd4fac886f9c05cbf7cf58d6ff652b80c23064f8c2cf6cea2fe7a0f65aa477f1
 ```
