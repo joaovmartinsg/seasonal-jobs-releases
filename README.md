@@ -1,8 +1,8 @@
 # SeasonalJobs Automator
 
 <p align="center">
-  <a href="https://github.com/joaovmartinsg/seasonal-jobs-releases/releases/tag/v1.7.0">
-    <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.7.0-2563EB?style=for-the-badge" alt="Versão v1.7.0">
+  <a href="https://github.com/joaovmartinsg/seasonal-jobs-releases/releases/tag/v1.7.1">
+    <img src="https://img.shields.io/badge/Vers%C3%A3o-v1.7.1-2563EB?style=for-the-badge" alt="Versão v1.7.1">
   </a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%20(64--bit)-0F172A?style=for-the-badge" alt="Windows 10/11 64-bit">
   <a href="https://github.com/joaovmartinsg/seasonal-jobs-releases/releases/latest/download/SeasonalJobs_Setup.exe">
@@ -16,23 +16,29 @@ O **SeasonalJobs Automator** é um aplicativo desktop para **Windows 10 e Window
 
 ## Download (Versão Atual)
 
-[**Baixar SeasonalJobs_Setup.exe (v1.7.0)**](https://github.com/joaovmartinsg/seasonal-jobs-releases/releases/latest/download/SeasonalJobs_Setup.exe)
+[**Baixar SeasonalJobs_Setup.exe (v1.7.1)**](https://github.com/joaovmartinsg/seasonal-jobs-releases/releases/latest/download/SeasonalJobs_Setup.exe)
 
 | Informação | Detalhes |
 | --- | --- |
-| **Versão atual** | `v1.7.0` |
-| **Data de lançamento** | 05/12/2026 |
-| **Tamanho do instalador (`SeasonalJobs_Setup.exe`)** | 44.30 MB |
-| **Hash SHA-256** | `bd4fac886f9c05cbf7cf58d6ff652b80c23064f8c2cf6cea2fe7a0f65aa477f1` |
+| **Versão atual** | `v1.7.1` |
+| **Data de lançamento** | 13/12/2026 |
+| **Tamanho do instalador (`SeasonalJobs_Setup.exe`)** | 44.56 MB |
+| **Hash SHA-256** | `661e061cf5085bfebaf854c639a95f0e68760c7db59c3895a6822f5ad64d0d02` |
 
 - [Ver todas as versões lançadas e arquivos de verificação](https://github.com/joaovmartinsg/seasonal-jobs-releases/releases)
 
 ---
 
-## Novidades da versão v1.7.0
+## Novidades da versão v1.7.1
 
-- Melhorias gerais de estabilidade, desempenho e compatibilidade na versão `v1.7.0`.
-- Consulte a página de releases para acompanhar os detalhes completos desta atualização.
+- **Atualizações mais confiáveis:** o aplicativo só inicia a instalação quando encontra o instalador oficial e confirma sua integridade pelo arquivo SHA-256; o novo processo de distribuição verifica o aplicativo e o instalador antes de publicar.
+- **Restauração e encerramento mais seguros:** se o backup já foi restaurado mas a interface falhar ao atualizar ou ler as configurações, o aplicativo bloqueia alterações até a recarga; resultados antigos do Histórico são descartados e um fechamento abortado retoma autosave e serviços compatíveis quando seguro.
+- **Interface muito mais fluida e responsiva durante envios em massa, backups e consultas ao Histórico:** o acompanhamento da fila de envio, recargas e limpeza do Histórico, backup e restauração manual em `.zip`, inspeção e faxina de disco, painel de Análises (A/B) e exportações em CSV/Excel agora executam em segundo plano sem congelar a janela, com melhor adaptação visual a telas menores e escalas de exibição do Windows (100%, 125% e 150%) e encerramento mais seguro.
+- **Monitoramento Gmail mais seguro após interrupções:** mensagens com vínculo ambíguo permanecem para revisão, e ações interrompidas não são repetidas sem confirmação do estado no Gmail. A restauração também preserva e verifica o registro local dessas ações.
+- **Monitoramento IMAP, detecção de *bounces* e classificação de respostas muito mais precisos:** leitura MIME aprimorada (HTML/texto com separação de citações e preservação de formulários de candidatura), detecção confiável de avisos de entrega com registro no Histórico, blacklist restrita a endereços ou domínios comprovadamente inexistentes (com botão de auditoria local de entradas suspeitas), organização Gmail alinhada à classificação exibida (persistindo localmente antes de mover ou arquivar mensagens e mantendo falhas temporárias fora da Lixeira) e filtros do Histórico consistentes com a categoria efetiva de cada mensagem.
+- **Restauração de backups mais segura, com reversão automática e suporte a backups antigos:** a restauração passa a bloquear envios concorrentes, criar uma cópia verificada de segurança antes de alterar os dados, reverter automaticamente o estado anterior em caso de erro ou fechamento inesperado na próxima abertura, preservar Senhas de App locais apenas para a mesma conta Gmail e oferecer restauração assistida com aviso explícito para backups antigos sem manifesto.
+- **Backups diários e manuais unificados e mais seguros:** os backups automáticos diários passam a usar o mesmo formato portátil verificado por SHA-256 dos backups manuais, omitindo automaticamente suas Senhas de App, mantendo os últimos 5 backups diários (preservando backups manuais e cópias antigas sem sobrescrita) e podendo ser restaurados diretamente pelo botão **Restaurar Backup (.zip)**.
+- Consolidação documental e arquitetural do ciclo de estabilidade (sem alterações no funcionamento do aplicativo).
 
 ---
 
@@ -74,5 +80,5 @@ Get-FileHash .\SeasonalJobs_Setup.exe -Algorithm SHA256
 Compare o resultado exibido no PowerShell com o hash desta versão:
 
 ```text
-bd4fac886f9c05cbf7cf58d6ff652b80c23064f8c2cf6cea2fe7a0f65aa477f1
+661e061cf5085bfebaf854c639a95f0e68760c7db59c3895a6822f5ad64d0d02
 ```
